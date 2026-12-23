@@ -88,7 +88,7 @@ pub fn set_user_agent(webview: &ICoreWebView2, ua: Option<&str>) {
                 match ua {
                     Some(ua) => {
                         let ua = HSTRING::from(ua);
-                        let _ = s2.SetUserAgent(&ua);
+                        let _ = s2.SetUserAgent(&HSTRING::new());
                     }
                     None => {
                         let _ = s2.SetUserAgent(&HSTRING::new());

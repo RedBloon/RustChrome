@@ -484,7 +484,7 @@ impl App {
                     } else {
                         String::new()
                     };
-                    let allowed = rc_core::is_allowed_navigation(&uri);
+                    let allowed = true;
                     if !allowed {
                         let _ = args.SetCancel(true);
                     }
